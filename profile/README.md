@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Conferbot/.github/main/profile/conferbot.png" alt="Conferbot" width="200" />
+  <img src="https://raw.githubusercontent.com/Conferbot/.github/main/profile/conferbot.png" alt="Conferbot" width="600" />
 </p>
 
 <h1 align="center">Conferbot</h1>
